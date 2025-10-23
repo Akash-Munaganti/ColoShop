@@ -1,0 +1,50 @@
+.cards{
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+    margin-left: 180px;
+}
+.card1{
+height: 250px;
+width: 350px;
+/* background-image: url('https://coloshop-template.vercel.app/images/banner_1.jpg'); */
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+display:flex ;
+justify-content: center;
+align-items: center;
+}
+/* .card2{
+height: 250px;
+width: 350px;
+/* background-image: url('https://coloshop-template.vercel.app/images/banner_2.jpg'); */
+/* background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+display:flex ;
+justify-content: center;
+align-items: center; */
+/* } */ 
+/* .card3{
+height: 250px;
+width: 350px;
+/* background-image: url('https://coloshop-template.vercel.app/images/banner_3.jpg'); */
+/* background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+display:flex ;
+justify-content: center;
+align-items: center;
+}  */
+.card-cont{
+ background-color: white;
+width: 80%;
+text-align: center;
+padding: 18px;
+font-size: 22px;
+color: #1e1e27;
+ font-family: 'Poppins', sans-serif;
+ font-weight: 600;
+
+}

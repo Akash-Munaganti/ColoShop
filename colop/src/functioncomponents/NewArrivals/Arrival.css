@@ -1,0 +1,91 @@
+.arraival-head{
+    text-align: center;
+    font-size: 40px;
+}
+
+hr{
+
+width: 150px;
+height: 5px;
+text-align: center;
+margin: auto;
+background-color: red;
+}
+.arr-list{
+    display: flex;
+   /* gap: 20px; */
+   font-size: 18px;
+   list-style: none;
+   border: 2px solid black;
+   width: fit-content;
+   text-align: center;
+   margin: auto;
+   margin-top: 20px;
+   margin-bottom: 30px;
+}
+.li-item{
+    padding: 7px;
+    border: 1px solid black;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.cardp{
+    height: 350px;
+    width: 230px;
+    text-align: center;
+    border: 1px solid black;
+    border-left: none;
+    border-top: none;
+    border-bottom: none;
+    /* padding: 5px; */
+    border-color: rgb(79, 79, 78);
+    margin: 5px;
+    transition: box-shadow 0.3s ease;
+
+}
+.cardp:hover{
+    margin: 2px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+
+    border: 1px solid grey;
+
+}
+.cardp:hover .btn-cart{
+    opacity: 1;
+  visibility: visible;
+
+}
+.btn-cart{
+    visibility: hidden;
+    background-color: red;
+    color: rgb(245, 242, 242);
+    width: 100%;
+    border-width: 0px;
+    border-radius: 4px;
+    padding: 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.pcont{
+    font-size: 15px;
+    font-weight: 550;
+    padding: 10px;
+}
+.price{
+    color: red;
+    font-weight: 550;
+    font-size: 15px;
+    
+}
+.oldprice{
+    color: rgb(79, 76, 76);
+    font-size: 13px;
+
+}
+.cardsofproducts{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    width: 80%;
+   margin: auto;
+    
+}
